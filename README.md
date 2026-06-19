@@ -1,3 +1,13 @@
+# RSSOwlnix
+
+RSS/Atom/RDF feed reader based on RSSOwl, built on the Eclipse RCP platform.
+
+## What's New (WIP)
+
+- Added **regex search** — Search News conditions now include "matches regex" and "doesn't match regex" specifiers for Entire News, Title, Description, Author, and Attachments fields. Uses Java regular expression syntax (e.g. `\bword\b`, `foo.+bar`). Invalid patterns are flagged inline in the search UI.
+
+## Links
+
 releases: https://github.com/Xyrio/RSSOwlnix/releases
 
 updates feed: https://xyrio.github.io/RSSOwlnix-site/updates.rss

@@ -2,6 +2,7 @@ updates feed: https://xyrio.github.io/RSSOwlnix-site/updates.rss
 
 # WIP
 - updated crash report email
+- added "matches regex" and "doesn't match regex" specifiers to Search News conditions for Entire News, Title, Description, Author, and Attachments fields; invalid patterns are flagged with an error decoration in the UI
 
 # 2.10.0-beta
 - runs with java 17,21 [#116](https://github.com/Xyrio/RSSOwlnix/issues/116)
